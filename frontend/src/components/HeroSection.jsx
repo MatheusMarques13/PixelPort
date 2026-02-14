@@ -152,7 +152,7 @@ const HeroSection = () => {
           className="font-pixel text-[#ffd1e7] leading-none mb-6"
           style={{ fontSize: 'clamp(2rem, 8vw, 5.5rem)' }}
         >
-          {profileData.name}
+          {profile?.name || 'PIXEL_CRAFT'}
         </motion.h1>
 
         {/* Tagline */}
@@ -162,7 +162,7 @@ const HeroSection = () => {
           transition={{ delay: 0.6 }}
           className="font-body text-[#aaa] text-lg md:text-xl lg:text-2xl leading-relaxed mb-4 max-w-2xl mx-auto"
         >
-          {profileData.tagline}
+          {profile?.tagline || 'Crafting Worlds One Pixel at a Time'}
         </motion.p>
 
         {/* Role with blinking cursor */}
@@ -173,7 +173,7 @@ const HeroSection = () => {
           className="flex items-center justify-center gap-1 mb-12"
         >
           <span className="font-mono text-xs md:text-sm tracking-[0.0875em] uppercase text-[#717171]">
-            {'>'} {profileData.role}
+            {'>'} {profile?.role || 'Pixel Art Director & Game Artist'}
           </span>
           <span
             className="inline-block w-2 h-4 bg-[#d987ff] rounded-[1px]"
