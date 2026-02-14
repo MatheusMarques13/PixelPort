@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Send, Loader2 } from 'lucide-react';
 import { toast } from 'sonner';
+import { submitContact } from '../api';
 
 const ContactSection = () => {
   const [formData, setFormData] = useState({
