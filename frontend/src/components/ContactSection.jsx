@@ -93,15 +93,14 @@ const ContactSection = () => {
               transition={{ delay: 0.4 }}
               className="hidden lg:block"
             >
-              <div className="inline-flex gap-1 p-4 bg-[#1a1a1a] border border-[#2a2a2a] rounded-lg">
+              <div className="inline-grid p-4 bg-[#1a1a1a] border border-[#2a2a2a] rounded-lg" style={{ gridTemplateColumns: 'repeat(8, 1fr)', gap: '3px' }}>
                 {/* Small pixel art envelope */}
                 {generateEnvelopePixels().map((color, i) => (
                   <motion.div
                     key={i}
-                    className="w-3 h-3 rounded-[1px]"
+                    className="w-4 h-4 rounded-[1px]"
                     style={{
                       backgroundColor: color || 'transparent',
-                      gridColumn: (i % 8) + 1,
                     }}
                     animate={{ opacity: color ? [0.5, 1, 0.5] : 0 }}
                     transition={{
