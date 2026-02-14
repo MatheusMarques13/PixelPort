@@ -1,7 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
-import { navLinks, profileData } from '../data/mock';
+
+const navLinks = [
+  { label: 'Works', href: '#works' },
+  { label: 'About', href: '#about' },
+  { label: 'Skills', href: '#skills' },
+  { label: 'Contact', href: '#contact' },
+];
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
