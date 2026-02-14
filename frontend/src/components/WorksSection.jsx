@@ -18,11 +18,16 @@ const categoryColors = {
   'Fine Art': '#ff84e4',
 };
 
-const allCategories = ['All', ...new Set(projects.flatMap((p) => p.categories))];
-
 const WorksSection = () => {
   const [activeFilter, setActiveFilter] = useState('All');
   const [hoveredProject, setHoveredProject] = useState(null);
+  const [projects, setProjects] = useState([]);
+
+  useEffect(() => {
+    getProjects().then(setProjects).catch(console.error);
+  }, []);
+
+  const allCategories = ['All', ...new Set(projects.flatMap((p) => p.categories))];
 
   const filteredProjects =
     activeFilter === 'All'
