@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { skills, services } from '../data/mock';
+import { getSkills, getServices } from '../api';
 
 const SkillBar = ({ skill, delay }) => (
   <motion.div
