@@ -1,7 +1,7 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowUpRight, Eye } from 'lucide-react';
-import { projects } from '../data/mock';
+import { getProjects } from '../api';
 
 const categoryColors = {
   'Game Art': '#ffd1e7',
