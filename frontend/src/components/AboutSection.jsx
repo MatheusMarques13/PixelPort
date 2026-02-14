@@ -159,10 +159,10 @@ const AboutSection = () => {
 
         {/* Stats */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-20">
-          <StatCard value={profileData.stats.projectsCompleted + '+'} label="Projects Done" delay={0.1} />
-          <StatCard value={profileData.stats.clientsWorldwide} label="Clients" delay={0.15} />
-          <StatCard value={profileData.stats.yearsExperience} label="Years Exp" delay={0.2} />
-          <StatCard value={profileData.stats.awardsWon} label="Awards" delay={0.25} />
+          <StatCard value={profile.stats.projectsCompleted + '+'} label="Projects Done" delay={0.1} />
+          <StatCard value={profile.stats.clientsWorldwide} label="Clients" delay={0.15} />
+          <StatCard value={profile.stats.yearsExperience} label="Years Exp" delay={0.2} />
+          <StatCard value={profile.stats.awardsWon} label="Awards" delay={0.25} />
         </div>
 
         {/* Testimonials */}
