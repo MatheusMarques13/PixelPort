@@ -51,6 +51,11 @@ const starPattern = [
 
 const HeroSection = () => {
   const [cursorVisible, setCursorVisible] = useState(true);
+  const [profile, setProfile] = useState(null);
+
+  useEffect(() => {
+    getProfile().then(setProfile).catch(console.error);
+  }, []);
 
   useEffect(() => {
     const interval = setInterval(() => {
