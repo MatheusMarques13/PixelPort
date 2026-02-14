@@ -109,7 +109,7 @@ const AboutSection = () => {
               transition={{ delay: 0.2 }}
               className="font-body text-lg md:text-xl text-[#ccc] leading-relaxed mb-6"
             >
-              {profileData.bio}
+              {profile.bio}
             </motion.p>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
