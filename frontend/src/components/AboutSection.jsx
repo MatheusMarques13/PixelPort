@@ -118,7 +118,7 @@ const AboutSection = () => {
               transition={{ delay: 0.3 }}
               className="font-body text-base text-[#aaa] leading-relaxed mb-8"
             >
-              {profileData.longBio}
+              {profile.longBio}
             </motion.p>
 
             {/* Info chips */}
