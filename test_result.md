@@ -101,3 +101,113 @@
 #====================================================================================================
 # Testing Data - Main Agent and testing sub agent both should log testing data below this section
 #====================================================================================================
+
+user_problem_statement: "Creative portfolio website based on pixel art with MongoDB backend"
+
+backend:
+  - task: "GET /api/profile - returns profile data"
+    implemented: true
+    working: "NA"
+    file: "server.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+        - agent: "main"
+        - comment: "Implemented profile endpoint with seed data on startup"
+
+  - task: "GET /api/projects - returns all projects"
+    implemented: true
+    working: "NA"
+    file: "server.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+        - agent: "main"
+        - comment: "Implemented projects endpoint, sorted by order"
+
+  - task: "GET /api/skills - returns all skills"
+    implemented: true
+    working: "NA"
+    file: "server.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+        - agent: "main"
+        - comment: "Implemented skills endpoint"
+
+  - task: "GET /api/testimonials - returns all testimonials"
+    implemented: true
+    working: "NA"
+    file: "server.py"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+        - agent: "main"
+        - comment: "Implemented testimonials endpoint"
+
+  - task: "GET /api/services - returns all services"
+    implemented: true
+    working: "NA"
+    file: "server.py"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+        - agent: "main"
+        - comment: "Implemented services endpoint"
+
+  - task: "POST /api/contact - submit contact form message"
+    implemented: true
+    working: "NA"
+    file: "server.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+        - agent: "main"
+        - comment: "Implemented contact form submission, stores in MongoDB"
+
+  - task: "Database seeding on startup"
+    implemented: true
+    working: "NA"
+    file: "server.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+        - working: "NA"
+        - agent: "main"
+        - comment: "Seeds profile, projects, skills, testimonials, services if collections are empty"
+
+metadata:
+  created_by: "main_agent"
+  version: "1.0"
+  test_sequence: 1
+  run_ui: false
+
+test_plan:
+  current_focus:
+    - "GET /api/profile"
+    - "GET /api/projects"
+    - "GET /api/skills"
+    - "GET /api/testimonials"
+    - "GET /api/services"
+    - "POST /api/contact"
+    - "Database seeding on startup"
+  stuck_tasks: []
+  test_all: true
+  test_priority: "high_first"
+
+agent_communication:
+    - agent: "main"
+    - message: "All backend endpoints implemented with seed data. Backend runs on port 8001. Test all GET endpoints return seeded data, and POST /api/contact stores a message. All endpoints prefixed with /api."
