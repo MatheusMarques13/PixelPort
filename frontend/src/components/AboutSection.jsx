@@ -19,6 +19,16 @@ const StatCard = ({ value, label, delay }) => (
 );
 
 const AboutSection = () => {
+  const [profile, setProfile] = useState(null);
+  const [testimonials, setTestimonials] = useState([]);
+
+  useEffect(() => {
+    getProfile().then(setProfile).catch(console.error);
+    getTestimonials().then(setTestimonials).catch(console.error);
+  }, []);
+
+  if (!profile) return null;
+
   return (
     <section id="about" className="bg-[#111111] py-20 md:py-32 px-4 lg:px-8">
       <div className="max-w-[1920px] mx-auto">
