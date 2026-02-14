@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
-import { profileData } from '../data/mock';
+import { getProfile } from '../api';
 
 // Pixel grid decoration component
 const PixelGrid = ({ className, colors, size = 6, gap = 2 }) => {
