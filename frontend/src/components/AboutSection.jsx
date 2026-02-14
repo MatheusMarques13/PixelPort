@@ -132,13 +132,13 @@ const AboutSection = () => {
               <div className="flex items-center gap-2 px-3 py-1.5 bg-[#1a1a1a] border border-[#2a2a2a] rounded-full">
                 <MapPin size={13} className="text-[#88a2ff]" />
                 <span className="font-mono text-[10px] tracking-[0.0875em] uppercase text-[#aaa]">
-                  {profileData.location}
+                  {profile.location}
                 </span>
               </div>
               <div className="flex items-center gap-2 px-3 py-1.5 bg-[#1a1a1a] border border-[#2a2a2a] rounded-full">
                 <Mail size={13} className="text-[#d987ff]" />
                 <span className="font-mono text-[10px] tracking-[0.0875em] uppercase text-[#aaa]">
-                  {profileData.email}
+                  {profile.email}
                 </span>
               </div>
               <div className="flex items-center gap-2 px-3 py-1.5 bg-[#1a1a1a] border border-[#2a2a2a] rounded-full">
