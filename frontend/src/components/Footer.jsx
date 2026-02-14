@@ -1,16 +1,15 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowUpRight } from 'lucide-react';
-import { profileData } from '../data/mock';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   const socialLinks = [
-    { label: 'Twitter', href: profileData.socialLinks.twitter },
-    { label: 'GitHub', href: profileData.socialLinks.github },
-    { label: 'Dribbble', href: profileData.socialLinks.dribbble },
-    { label: 'Instagram', href: profileData.socialLinks.instagram },
+    { label: 'Twitter', href: 'https://twitter.com' },
+    { label: 'GitHub', href: 'https://github.com' },
+    { label: 'Dribbble', href: 'https://dribbble.com' },
+    { label: 'Instagram', href: 'https://instagram.com' },
   ];
 
   return (
