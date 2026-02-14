@@ -40,6 +40,14 @@ const SkillBar = ({ skill, delay }) => (
 
 const SkillsSection = () => {
   const [activeCategory, setActiveCategory] = useState('All');
+  const [skills, setSkills] = useState([]);
+  const [services, setServices] = useState([]);
+
+  useEffect(() => {
+    getSkills().then(setSkills).catch(console.error);
+    getServices().then(setServices).catch(console.error);
+  }, []);
+
   const categories = ['All', 'Core', 'Tools', 'Design'];
 
   const filteredSkills =
