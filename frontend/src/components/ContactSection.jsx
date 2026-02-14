@@ -25,13 +25,18 @@ const ContactSection = () => {
       return;
     }
     setIsSubmitting(true);
-    // Simulate API call
-    await new Promise((resolve) => setTimeout(resolve, 1500));
-    setIsSubmitting(false);
-    setSubmitted(true);
-    toast.success('Message sent! I will get back to you soon.');
-    setFormData({ name: '', email: '', projectType: '', message: '' });
-    setTimeout(() => setSubmitted(false), 3000);
+    try {
+      await submitContact(formData);
+      setSubmitted(true);
+      toast.success('Message sent! I will get back to you soon.');
+      setFormData({ name: '', email: '', projectType: '', message: '' });
+      setTimeout(() => setSubmitted(false), 3000);
+    } catch (err) {
+      console.error(err);
+      toast.error('Failed to send message. Please try again.');
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const projectTypes = [
