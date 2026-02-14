@@ -1,7 +1,7 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { MapPin, Mail, Calendar, Award } from 'lucide-react';
-import { profileData, testimonials } from '../data/mock';
+import { getProfile, getTestimonials } from '../api';
 
 const StatCard = ({ value, label, delay }) => (
   <motion.div
